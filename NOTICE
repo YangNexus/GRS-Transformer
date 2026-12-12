@@ -1,0 +1,57 @@
+GRS-Transformer
+Copyright (c) 2026 YangNexus
+
+This program is distributed under the GNU Affero General Public License,
+version 3 or (at your option) any later version. See LICENSE.
+
+Third-party code
+
+The files listed below contain code adapted for the PCB detector. Original
+copyright notices are retained in the source. The Apache License, Version 2.0
+is included in LICENSES/Apache-2.0.txt.
+
+* Ultralytics YOLO (AGPL-3.0)
+  https://github.com/ultralytics/ultralytics
+  Convolution, fusion and concatenation helpers in grs_transformer/layers.py.
+
+* DEIM (Apache-2.0)
+  Copyright (c) 2024 The DEIM Authors. All Rights Reserved.
+  https://github.com/ShihuaHuang95/DEIM
+  Encoder layers, decoder components and operations in layers.py, dfine.py
+  and ops.py. The GRS decoder extends these components in decoder.py and gsa.py.
+
+* D-FINE (Apache-2.0)
+  Copyright (c) 2024 D-FINE Authors. All Rights Reserved.
+  https://github.com/Peterande/D-FINE
+  Backbone, encoder, decoder and distributional regression in layers.py,
+  dfine.py and ops.py, with extensions in decoder.py and gsa.py.
+
+* PaddleDetection (Apache-2.0)
+  https://github.com/PaddlePaddle/PaddleDetection
+  HGNetV2 backbone in layers.py.
+
+* RT-DETR (Apache-2.0)
+  Copyright (c) 2023 lyuwenyu. All Rights Reserved.
+  https://github.com/lyuwenyu/RT-DETR
+  Detection utilities in ops.py.
+
+* DETR (Apache-2.0)
+  Copyright (c) Facebook, Inc. and its affiliates. All Rights Reserved.
+  https://github.com/facebookresearch/detr
+  Bounding box conversion in ops.py.
+
+* MambaOut (Apache-2.0)
+  https://github.com/yuweihao/MambaOut
+  Gated convolution in the directional strip mixer in layers.py.
+
+* PyTorch Image Models (timm, Apache-2.0)
+  Copyright 2020 Ross Wightman.
+  https://github.com/huggingface/pytorch-image-models
+  Stochastic depth in layers.py.
+
+External models used to prepare inputs
+
+Depth Anything V2 and TIPSv2 are obtained separately from their authors.
+No external model weights are distributed in this repository.
+https://github.com/DepthAnything/Depth-Anything-V2
+https://github.com/google-deepmind/tips

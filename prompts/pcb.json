@@ -1,0 +1,55 @@
+{
+  "text_encoder": "TIPSv2 B/14",
+  "embedding_dim": 768,
+  "class_order": [
+    "missing_hole",
+    "mouse_bite",
+    "open_circuit",
+    "short",
+    "spurious_copper",
+    "spur"
+  ],
+  "class_descriptions": {
+    "missing_hole": [
+      "a printed circuit board defect where an expected drilled hole or via is absent",
+      "a circular pad region on a PCB with a missing dark hole opening",
+      "an incomplete PCB pad where the hole area is filled or not drilled",
+      "a local PCB defect showing a missing via hole inside the copper pad"
+    ],
+    "mouse_bite": [
+      "a PCB edge or trace defect with small semicircular bite-like notches",
+      "a copper trace boundary with repeated small concave bite marks",
+      "a local printed circuit board defect resembling tiny mouse bites along copper",
+      "an irregular notched copper edge with small rounded missing pieces"
+    ],
+    "open_circuit": [
+      "a PCB copper trace defect where the conductive line is broken and disconnected",
+      "a narrow copper path interrupted by a gap causing an open circuit",
+      "a discontinuity in a printed circuit board trace with separated copper ends",
+      "a broken conductive track on a PCB creating a visible line gap"
+    ],
+    "short": [
+      "a PCB defect where adjacent copper traces are incorrectly connected",
+      "an unwanted copper bridge causing a short circuit between neighboring tracks",
+      "a local abnormal connection joining two separate printed circuit board traces",
+      "a solder-like or copper-like bridge across nearby PCB conductors"
+    ],
+    "spurious_copper": [
+      "an unwanted extra copper blob or island on the printed circuit board surface",
+      "a PCB defect with redundant copper residue outside the intended trace pattern",
+      "an isolated abnormal copper fragment appearing between normal PCB tracks",
+      "extra spurious copper material that should not exist in the circuit pattern"
+    ],
+    "spur": [
+      "a thin unwanted copper protrusion extending from a normal PCB trace",
+      "a small branch-like copper spur sticking out from a conductive track",
+      "a narrow redundant copper extension attached to a printed circuit board line",
+      "a local PCB defect where a copper trace has a sharp extra protruding tail"
+    ]
+  },
+  "anchors": {
+    "normal": "a normal printed circuit board region with regular copper traces, intact pads, and no defect",
+    "abnormal": "an abnormal printed circuit board defect region with broken, missing, shorted, bitten, or redundant copper patterns"
+  },
+  "aggregation": "L2-normalize each sentence embedding, average the four embeddings per class, and L2-normalize each class mean. Encode and normalize the two anchors separately."
+}
